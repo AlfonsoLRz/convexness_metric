@@ -1,4 +1,4 @@
-# convexness_metric
+# Convexness metric (Asafi et al., 2023)
 
 Metric for measuring how convex a 3D mesh is, implementing *Weak Convex Decomposition by Lines-of-sight* (Asafi et al., 2013).
 
